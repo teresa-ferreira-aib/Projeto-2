@@ -1,0 +1,21 @@
+body {
+	background-color: #FFF8DC;
+	font-family: Arial;
+	margin: 20px;
+	padding: 15px;
+}
+h1, h2 {
+	color: #DC143C;
+	font-family: Georgia;
+}
+.destaque {
+	background-color: #DC143C;
+	color: #FFF8DC;
+	margin: 20px;
+	padding: 15px;
+}
+/*
+1.O mais difícil para mim foi escolher as cores, na parte do destaque. Primeiro estava a escolher códigos de cores que não ficavam bem juntas e que faziam com que não desse para ler o texto, principalmente, como disse, no destaque. Para conseguir que ficasse bem, fui simplesmente experimentando várias cores, até que o texto ficasse bem legível mas também combinasse com a cor escolhida para os títulos e para o fundo.
+2.Para mim, o que complicou foi não estar a conseguir ver logo o nome inteiro dos ficheiros, tanto do index, quanto da fotografia. Quando estava a inserir a "src" da fotografia colocava o nome com que achava que tinha guardado esse ficheiro nos documentos, dentro da pasta do projeto 2. No entanto, quando ia abrir o index no navegador (Edge) a fotografia não carregava e não aparecia. Para tentar perceber o que se passava de errado, dentro da pasta do projeto 2, cliquei 2 vezes na imagem e vi que, por cima desta, aparecia o nome que tinha colocado mas com reticências no final. Assim, percebi que havia mais do que aquilo que tinha escrito no nome, então, abri o explador de ficheiros, depois cliquei em "Ver" e de seguida em "Extensões de nome de ficheiro". Vi que repetia duas vezes "jpg" e "html" no nome dos ficheiros, alterei-os e depois ficou bem.
+3.Tendo em conta esta minha confusão relacionada à "src", acho que faz mais sentido escolher falar sobre o que esta significa e a sua utilidade. A "src", abreviação de source, serve para dizer ao navegador onde está a foto que ele tem de ir buscar e mostrar na página, ou seja, traz o conteúdo de um ficheiro externo para dentro da página, quase como se este passasse a estar "fisicamente" dentro da página.
+*/
